@@ -1,6 +1,18 @@
 # VR drug-cue craving meta-analysis — analysis code
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24183017.svg)](https://doi.org/10.5281/zenodo.24183017)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24183017.svg
+        
+        
+        
+        
+        
+        )](https://doi.org/10.5281/zenodo.24183017
+        
+        
+        
+        
+        
+        )
 
 Three-level random-effects meta-analysis (REML, `metafor::rma.mv`) of VR drug-cue vs neutral-cue craving
 (Hedges' g), 30 cohorts / 55 contrasts, with cluster-robust CR2 inference and Satterthwaite df (`clubSandwich`).
@@ -36,7 +48,7 @@ Prediction intervals are model-based (`predict.rma`), not CR2-calibrated.
 
 `analysis_input_55.csv` is a **reconstructed** input, not the original 55-row analysis file:
 `value_origin` = 25 `recomputed_from_MSD`, 27 `table1_g_override`, 3 `v017_candidate_value`; `vi` as supplied.
-The reconstruction gives baseline g = 0.68 [0.49, 0.88], df 28.1 vs the manuscript's 0.68 [0.49, 0.87], df 28.2.
+The reconstruction gives baseline g = 0.68 [0.49, 0.88], df 28.1 vs the manuscript's 0.68 [0.49, 0.88], df 28.2.
 Results here are therefore not a formal reproduction of the manuscript analysis.
 In Figures S3/S6, black rows are computed by this code; gray rows are values quoted from the manuscript.
 
